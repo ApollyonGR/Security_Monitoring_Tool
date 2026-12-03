@@ -12,6 +12,6 @@
 !logs/
 !logs/*
 !README.md
-!build.sh
+!makefile
 !helperFunctions.c
 !helperFunctions.h
