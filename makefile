@@ -1,0 +1,2 @@
+monitor: main.c fileio.c analysis.c security_event.c helperFunctions.c fileio.h analysis.h security_event.h helperFunctions.h
+	gcc -std=c11 -Wall -Wextra main.c fileio.c analysis.c security_event.c helperFunctions.c -o monitor
