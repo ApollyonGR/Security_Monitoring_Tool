@@ -68,12 +68,14 @@ void displayEvents(FILE *stream, SecurityEvent events[], int totalEvents)
 
 void displaySecurityAlerts(FILE *stream) {
     
-    printf("\n==================="
+    fprintf(stream, 
+           "\n==================="
            "\n  Security Alerts  "
            "\n===================\n");
  
     if (failedLoginAlert == 1){ 
-        printf("\n**********************"
+        fprintf(stream, 
+               "\n**********************"
                "\n  Failed Login Alert  "
                "\n**********************"
                "\nProblem  IP Address: %s"
@@ -82,7 +84,8 @@ void displaySecurityAlerts(FILE *stream) {
     }
 
     if (portScanAlert == 1) {
-        printf("\n*******************"
+        fprintf(stream, 
+               "\n*******************"
                "\n  Port Scan Alert  "
                "\n*******************"
                "\nProblem  IP Address: %s"
