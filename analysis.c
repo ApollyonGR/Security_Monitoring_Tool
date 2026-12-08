@@ -124,7 +124,7 @@ int displayAnalysisMenu(FILE *stream, SecurityEvent events[], int totalEvents){
     
     fprintf(stream, "\nTotal Events: %d", totalEvents);
     fprintf(stream, "\nFailed Logins: %d", countEventsByParameter(events, totalEvents, "FAILED_LOGIN"));
-    fprintf(stream, "\nSuccessful Logins: %d", countEventsByParameter(events, totalEvents, "SUCCESSFUL_LOGIN"));
+    fprintf(stream, "\nSuccessful Logins: %d", countEventsByParameter(events, totalEvents, "SUCCESS_LOGIN"));
     fprintf(stream, "\nMalware Events: %d", countEventsByParameter(events, totalEvents, "MALWARE"));
     fprintf(stream, "\nPhishing Events: %d", countEventsByParameter(events, totalEvents, "PHISHING"));
     fprintf(stream, "\nPort Scan Events: %d", countEventsByParameter(events, totalEvents, "PORT_SCAN"));
